@@ -1,0 +1,24 @@
+{
+  "entities": {
+    "Post": {
+      "title": "Post",
+      "description": "A news post about cyber security incidents",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "excerpt": { "type": "string" },
+        "originalUrl": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "category": { "type": "string" },
+        "createdAt": { "type": "number", "description": "Timestamp" }
+      },
+      "required": ["title", "excerpt", "originalUrl", "imageUrl", "createdAt"]
+    }
+  },
+  "firestore": {
+    "posts": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Collection of cyber security news posts."
+    }
+  }
+}

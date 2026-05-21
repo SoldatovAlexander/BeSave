@@ -1,0 +1,6 @@
+{
+  "name": "BeSave Cold Storage",
+  "description": "Приложение микроблога BeSave с архитектурой нулевого доверия и дизайном The Digital Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
