@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import ScrollToTop from './components/ScrollToTop';
 import { NewsGenerator } from './components/NewsGenerator';
 import Home from './pages/Home';
 import Blog from './pages/Blog';
@@ -12,6 +13,7 @@ import Company from './pages/Company';
 export default function App() {
   return (
     <Router>
+      <ScrollToTop />
       <div className="min-h-screen flex flex-col font-sans text-primary">
         <Navbar />
         <NewsGenerator />
