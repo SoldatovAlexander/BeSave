@@ -6,6 +6,8 @@ import Home from './pages/Home';
 import Blog from './pages/Blog';
 import CorporateClients from './pages/CorporateClients';
 import PrivateClients from './pages/PrivateClients';
+import Privacy from './pages/Privacy';
+import Company from './pages/Company';
 
 export default function App() {
   return (
@@ -19,6 +21,8 @@ export default function App() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/corporate-clients" element={<CorporateClients />} />
           <Route path="/private-clients" element={<PrivateClients />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/company" element={<Company />} />
         </Routes>
 
         <Footer />

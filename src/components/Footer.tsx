@@ -25,6 +25,7 @@ export default function Footer() {
         <div>
           <h5 className="font-bold text-zinc-950 mb-6 font-headline text-[13px]">Компания</h5>
           <ul className="space-y-4 font-headline text-[13px]">
+            <li><Link className="text-zinc-500 hover:text-security-orange transition-all underline underline-offset-8" to="/company">О нас</Link></li>
             <li><a className="text-zinc-500 hover:text-security-orange transition-all underline underline-offset-8" href="#">Безопасность</a></li>
             <li><a className="text-zinc-500 hover:text-security-orange transition-all underline underline-offset-8" href="#">Соответствие</a></li>
             <li><a className="text-zinc-500 hover:text-security-orange transition-all underline underline-offset-8" href="#">Контакты</a></li>
@@ -34,7 +35,7 @@ export default function Footer() {
         <div className="col-span-2 lg:col-span-1">
           <h5 className="font-bold text-zinc-950 mb-6 font-headline text-[13px]">Конфиденциальность</h5>
           <ul className="space-y-4 font-headline text-[13px]">
-            <li><a className="text-zinc-500 hover:text-security-orange transition-all underline underline-offset-8" href="#">Политика конфиденциальности</a></li>
+            <li><Link className="text-zinc-500 hover:text-security-orange transition-all underline underline-offset-8" to="/privacy">Политика конфиденциальности</Link></li>
             <li><a className="text-zinc-500 hover:text-security-orange transition-all underline underline-offset-8" href="#">Условия использования</a></li>
             <li><a className="text-zinc-500 hover:text-security-orange transition-all underline underline-offset-8" href="#">Политика сбора и использования данных</a></li>
           </ul>
